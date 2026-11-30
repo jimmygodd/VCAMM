@@ -69,7 +69,8 @@ jobs:
         echo "=== make clean ==="
         make clean 2>&1 || true
         echo "=== make package ==="
-        make package FINALPACKAGE=1 2>&1
+        make package FINALPACKAGE=1
+        THEOS_PACKAGE_SCHEME=rootless2>&1
         echo "=== result ==="
         ls -lh packages/ 2>&1
 
